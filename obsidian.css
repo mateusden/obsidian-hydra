@@ -1,0 +1,565 @@
+/* ========================================
+ *  OBSIDIAN — HYDRA NEO
+ *  Grafite, marfim e laranja queimado
+ *  ======================================== */
+
+:root {
+    --void: #151617;
+    --sidebar: #191A1B;
+    --surface: #202224;
+    --elevated: #292B2D;
+    --border: #37393A;
+
+    --text: #F1EFEA;
+    --muted: #92918D;
+
+    --accent: #D66A3F;
+    --accent-hover: #E47A50;
+}
+
+/* BASE */
+
+html,
+body,
+#root {
+background-color: var(--void);
+color: var(--text);
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    background-color: var(--sidebar);
+    border-right: 1px solid var(--border);
+}
+
+/* Navegação e lista de jogos */
+
+.sidebar__menu-item {
+    color: var(--muted);
+    border-radius: 7px;
+}
+
+.sidebar__menu-item:hover {
+    background-color: var(--surface);
+}
+
+/* Item selecionado: texto marfim, laranja só no ícone */
+
+.sidebar__menu-item--active,
+.sidebar__menu-item--active:hover {
+    background-color: var(--elevated);
+    color: var(--text);
+}
+
+.sidebar__menu-item--active svg.octicon {
+    color: var(--accent);
+}
+
+/* Busca de jogos */
+
+.sidebar .text-field-container__text-field--dark {
+    background-color: var(--void);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+.sidebar .text-field-container__text-field--focused {
+    border-color: var(--accent);
+}
+
+/* Botões ao lado da busca */
+
+.sidebar__play-button,
+.sidebar__add-button {
+    color: var(--muted);
+}
+
+.sidebar__play-button--active {
+    color: var(--accent);
+}
+
+/* Perfil */
+
+.sidebar-profile__button-title {
+    color: var(--text);
+}
+
+.sidebar-profile__button-game-running-title small {
+    color: var(--muted);
+}
+
+/* BARRA SUPERIOR */
+
+.title-bar {
+    background-color: var(--void);
+    border-bottom: 1px solid var(--border);
+}
+
+.title-bar__brand h4 {
+    color: var(--text);
+}
+
+/* BUSCA */
+
+.header__search {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+/* CONTEÚDO */
+
+.container__content {
+    background-color: var(--void);
+    color: var(--text);
+}
+
+/* CARTÕES */
+
+.game-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.game-card:hover {
+    border-color: var(--accent);
+}
+
+.game-item {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.library-game-card__wrapper {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.35);
+}
+
+.library-game-card__wrapper:hover {
+    background-color: var(--elevated);
+    border-color: var(--accent);
+}
+
+/* Tempo de jogo */
+
+.library-game-card__playtime {
+    background: rgba(21, 22, 23, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 5px;
+    color: var(--text);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* BIBLIOTECA — ADICIONAR E ESCANEAR */
+
+.library__action {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+}
+
+.library__action:hover {
+    background: var(--elevated);
+    border-color: var(--accent);
+}
+
+/* BOTÕES */
+
+.button--primary {
+    background-color: var(--accent);
+    color: #FFFFFF;
+}
+
+.button--primary:hover {
+    background-color: var(--accent-hover);
+}
+
+.button--outline {
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.button--outline:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.button--dark {
+    background-color: var(--elevated);
+    color: var(--text);
+}
+
+.button--danger {
+    background-color: #713B35;
+}
+
+/* CAMPOS DE TEXTO */
+
+.text-field-container__text-field--dark,
+.text-field-container__text-field--primary {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+/* DETALHES DO JOGO */
+
+.game-details__hero {
+    background-color: var(--surface);
+}
+
+.hero-panel {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+}
+
+/* CONFIGURAÇÕES */
+
+.settings__content {
+    background-color: var(--void);
+    color: var(--text);
+}
+
+/* MODAIS */
+
+.modal {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+/* MENUS */
+
+.dropdown-menu__item,
+.context-menu__item {
+    color: var(--text);
+}
+
+.dropdown-menu__item:hover,
+.context-menu__item:hover {
+    background-color: var(--elevated);
+}
+
+/* NOTIFICAÇÕES */
+
+.toast {
+    background-color: var(--elevated);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.achievement-notification {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.achievement-notification--rare {
+    border-color: #8B754B;
+}
+
+.achievement-notification--platinum {
+    border-color: #9B9B9B;
+}
+
+/* PÁGINA INICIAL */
+
+/* Destaque principal */
+
+.hero {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.hero:hover {
+    border-color: var(--accent);
+}
+
+/* Categorias */
+
+.home__buttons-list .button--outline {
+    background-color: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+}
+
+.home__buttons-list .button--outline:hover {
+    border-color: var(--muted);
+    color: var(--text);
+}
+
+/* Categoria selecionada: sem bloco laranja */
+
+.home__buttons-list .button--primary,
+.home__buttons-list .button--primary:hover {
+    background-color: var(--elevated);
+    border: 1px solid var(--accent);
+    color: var(--text);
+}
+
+/* Título da seção */
+
+.home__title {
+    color: var(--text);
+}
+
+.home__title-icon {
+    color: var(--accent);
+}
+
+/* Informações dos cartões */
+
+.game-card__title {
+    color: var(--text);
+}
+
+.game-card__download-options .badge {
+    background-color: rgba(21, 22, 23, 0.88);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text);
+}
+
+.game-card__specifics-item {
+    color: var(--muted);
+}
+
+/* CATÁLOGO */
+
+.game-item:hover {
+    background-color: var(--elevated);
+    border-color: var(--accent);
+}
+
+.game-item__genres,
+.catalogue__result-count,
+.catalogue__filters-hint,
+.catalogue__sort-label {
+    color: var(--muted);
+}
+
+.game-item__repackers .badge {
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text);
+}
+
+.catalogue__filters-container {
+    background-color: var(--sidebar);
+    border: 1px solid var(--border);
+}
+
+.filter-item {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.catalogue-mode-toggle__option--active {
+    background-color: var(--elevated);
+    color: var(--text);
+}
+
+/* Paginação */
+
+.pagination__button.button--primary,
+.pagination__button.button--primary:hover {
+    background-color: var(--elevated);
+    border: 1px solid var(--accent);
+    color: var(--text);
+}
+
+/* DETALHES DO JOGO */
+
+.hero-panel-actions__action:first-child {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+}
+
+.hero-panel-actions__action:first-child:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #FFFFFF;
+}
+
+.game-details__description-title,
+.game-details__reviews-title {
+    color: var(--text);
+}
+
+.gallery-slider__preview-button--active {
+    border: 2px solid var(--accent);
+}
+
+.game-details__review-item {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* DOWNLOADS */
+
+.download-group__simple-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.download-group__simple-title {
+    color: var(--text);
+}
+
+.download-group__header h2 {
+    color: var(--text);
+}
+
+.download-group__header-count {
+    background-color: var(--elevated);
+    color: var(--muted);
+}
+
+/* Progresso: a parte em laranja é o que já baixou */
+
+.download-group__progress-bar {
+    background-color: var(--border);
+    border-radius: 4px;
+}
+
+.download-group__progress-fill {
+    background-color: var(--accent);
+    border-radius: 4px;
+}
+
+/* CONFIGURAÇÕES */
+
+.settings__sidebar {
+    background-color: var(--sidebar);
+    border: 1px solid var(--border);
+}
+
+.settings__sidebar-button {
+    color: var(--muted);
+    border-radius: 7px;
+}
+
+.settings__sidebar-button:hover {
+    background-color: var(--surface);
+}
+
+.settings__sidebar-button--active,
+.settings__sidebar-button--active:hover {
+    background-color: var(--elevated);
+    color: var(--text);
+}
+
+.settings__sidebar-group-label {
+    color: var(--muted);
+}
+
+.settings-context-panel__group {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* Seletores e caixas de marcar */
+
+.select-field--primary {
+    background-color: var(--void);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: var(--text);
+}
+
+.select-field--focused {
+    border-color: var(--accent);
+}
+
+.checkbox-field__checkbox {
+    background-color: var(--void);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+.checkbox-field__checkbox.checked {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+}
+
+/* Janelas e menus */
+
+.modal {
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+.modal__header {
+    border-bottom: 1px solid var(--border);
+}
+
+.modal__header h3 {
+    color: var(--text);
+}
+
+.modal__header p {
+    color: var(--muted);
+}
+
+.dropdown-menu__content,
+.context-menu {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.dropdown-menu__separator,
+.context-menu__separator {
+    background-color: var(--border);
+}
+
+/* AJUSTE: respiro nos blocos das Configurações */
+
+.settings-context-panel__group {
+    padding: 16px 20px;
+}
+
+/* BARRA DE FERRAMENTAS (requer o patch) */
+
+.library-category-filter__container {
+    background-color: var(--sidebar);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.library-category-filter__option {
+    color: var(--muted);
+}
+
+.library-category-filter__option:hover {
+    background-color: var(--surface);
+}
+
+.library-category-filter__option--active,
+.library-category-filter__option--active:hover {
+    background-color: var(--elevated);
+    border: 1px solid var(--accent);
+    color: var(--text);
+}
+
+.library-toolbar-menu__trigger {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.library-toolbar-menu__trigger:hover {
+    border-color: var(--accent);
+}
